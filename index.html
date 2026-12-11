@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GALLERY 2</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        #big-container {
+            width: 90%;
+            display: flex;
+            flex-wrap: wrap;
+            margin: auto;
+            margin-top: 30px;
+        }
+
+        #big-container>.box {
+            width: 332px;
+            height: max-content;
+            flex-grow: 2;
+            background-color: #ddd;
+        }
+
+        .box>div {
+            border: 10px solid #fff;
+        }
+
+        .img-box1,
+        .img-box2,
+        .img-box4,
+        .img-box6,
+        .img-box8,
+        .img-box9,
+        .img-box10,
+        .img-box11 {
+            width: 100%;
+            background-color: red;
+            height: 250px;
+        }
+
+        .img-box3,
+        .img-box5,
+        .img-box7,
+        .img-box12 {
+            width: 100%;
+            height: 500px;
+            background-color: blue;
+        }
+
+        .box>div>/*a>*/img {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="big-container">
+        <div class="box box1">
+            <div class="img-box1"><!--<a href="galleryModele2/1.jpg">--><img src="galleryModele2/1.jpg" alt="box"><!--</a>--></div>
+            <div class="img-box2"><!--<a href="galleryModele2/2.jpg">--><img src="galleryModele2/2.jpg" alt="box"><!--</a>--></div>
+            <div class="img-box3"><!--<a href="galleryModele2/3.jpg">--><img src="galleryModele2/3.jpg" alt="box"><!--</a>--></div>
+        </div>
+
+        <div class="box box2">
+            <div class="img-box4"><!--<a href="galleryModele2/4.jpg">--><img src="galleryModele2/4.jpg" alt="box"><!--</a>--></div>
+            <div class="img-box5"><!--<a href="galleryModele2/5.jpg">--><img src="galleryModele2/5.jpg" alt="box"><!--</a>--></div>
+            <div class="img-box6"><!--<a href="galleryModele2/6.jpg">--><img src="galleryModele2/6.jpg" alt="box"><!--</a>--></div>
+        </div>
+
+        <div class="box box3">
+            <div class="img-box7"><!--<a href="galleryModele2/7.jpg">--><img src="galleryModele2/7.jpg" alt="box"><!--</a>--></div>
+            <div class="img-box8"><!--<a href="galleryModele2/8.jpg">--><img src="galleryModele2/8.jpg" alt="box"><!--</a>--></div>
+            <div class="img-box9"><!--<a href="galleryModele2/9.jpg">--><img src="galleryModele2/9.jpg" alt="box"><!--</a>--></div>
+        </div>
+        <div class="box box4">
+            <div class="img-box10"><!--<a href="galleryModele2/10.jp">--><img src="galleryModele2/10.jpg" alt="box"><!--</a>--></div>
+            <div class="img-box11"><!--<a href="galleryModele2/11.jp">--><img src="galleryModele2/11.jpg" alt="box"><!--</a>--></div>
+            <div class="img-box12"><!--<a href="galleryModele2/12.jp">--><img src="galleryModele2/12.jpg" alt="box"><!--</a>--></div>
+        </div>
+    </div>
+</body>
+
+</html>
