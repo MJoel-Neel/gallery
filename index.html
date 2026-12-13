@@ -1,90 +1,138 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GALLERY 2</title>
-    <style>
-        * {
-            padding: 0;
-            margin: 0;
-            box-sizing: border-box;
-        }
-
-        #big-container {
-            width: 90%;
-            display: flex;
-            flex-wrap: wrap;
-            margin: auto;
-            margin-top: 30px;
-        }
-
-        #big-container>.box {
-            width: 332px;
-            height: max-content;
-            flex-grow: 2;
-            background-color: #ddd;
-        }
-
-        .box>div {
-            border: 10px solid #fff;
-        }
-
-        .img-box1,
-        .img-box2,
-        .img-box4,
-        .img-box6,
-        .img-box8,
-        .img-box9,
-        .img-box10,
-        .img-box11 {
-            width: 100%;
-            background-color: red;
-            height: 250px;
-        }
-
-        .img-box3,
-        .img-box5,
-        .img-box7,
-        .img-box12 {
-            width: 100%;
-            height: 500px;
-            background-color: blue;
-        }
-
-        .box>div>/*a>*/img {
-            width: 100%;
-            height: 100%;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <meta name="description" content="Gallery, une collection photographique de paysages, d'architectures et de scènes de voyage. Explorez les images et affichez-les en plein écran.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Gallery — Collection photographique">
+  <meta property="og:description" content="Explorez une collection de photographies de paysages, d'architectures et de voyages.">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Gallery — Collection photographique</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/gallery.js" defer></script>
 </head>
-
 <body>
-    <div id="big-container">
-        <div class="box box1">
-            <div class="img-box1"><!--<a href="galleryModele2/1.jpg">--><img src="galleryModele2/1.jpg" alt="box"><!--</a>--></div>
-            <div class="img-box2"><!--<a href="galleryModele2/2.jpg">--><img src="galleryModele2/2.jpg" alt="box"><!--</a>--></div>
-            <div class="img-box3"><!--<a href="galleryModele2/3.jpg">--><img src="galleryModele2/3.jpg" alt="box"><!--</a>--></div>
-        </div>
+  <a class="skip-link" href="#gallery">Aller à la galerie</a>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Gallery, accueil">
+      <span class="brand-mark" aria-hidden="true">G.</span>
+      <span>GALLERY<span class="brand-period">.</span></span>
+    </a>
+    <p class="header-note">Une collection de moments et de lieux.</p>
+  </header>
 
-        <div class="box box2">
-            <div class="img-box4"><!--<a href="galleryModele2/4.jpg">--><img src="galleryModele2/4.jpg" alt="box"><!--</a>--></div>
-            <div class="img-box5"><!--<a href="galleryModele2/5.jpg">--><img src="galleryModele2/5.jpg" alt="box"><!--</a>--></div>
-            <div class="img-box6"><!--<a href="galleryModele2/6.jpg">--><img src="galleryModele2/6.jpg" alt="box"><!--</a>--></div>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">COLLECTION PHOTOGRAPHIQUE <span></span> ÉDITION 01</p>
+      <div class="intro-content">
+        <div>
+          <h1 id="page-title">Le monde,<br><em>en images.</em></h1>
+          <p class="intro-copy">Des lignes urbaines aux horizons lointains, une sélection de paysages et de scènes qui invitent à prendre le temps de regarder.</p>
         </div>
+        <div class="collection-count" aria-label="12 photographies">
+          <strong>12</strong>
+          <span>PHOTOGRAPHIES</span>
+        </div>
+      </div>
+    </section>
 
-        <div class="box box3">
-            <div class="img-box7"><!--<a href="galleryModele2/7.jpg">--><img src="galleryModele2/7.jpg" alt="box"><!--</a>--></div>
-            <div class="img-box8"><!--<a href="galleryModele2/8.jpg">--><img src="galleryModele2/8.jpg" alt="box"><!--</a>--></div>
-            <div class="img-box9"><!--<a href="galleryModele2/9.jpg">--><img src="galleryModele2/9.jpg" alt="box"><!--</a>--></div>
+    <section class="gallery-section" id="gallery" aria-label="Galerie de photographies">
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filtrer par catégorie">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Tout voir <span>12</span></button>
+          <button class="filter-button" type="button" data-filter="architecture" aria-pressed="false">Architecture</button>
+          <button class="filter-button" type="button" data-filter="landscape" aria-pressed="false">Paysages</button>
+          <button class="filter-button" type="button" data-filter="travel" aria-pressed="false">Voyages</button>
         </div>
-        <div class="box box4">
-            <div class="img-box10"><!--<a href="galleryModele2/10.jp">--><img src="galleryModele2/10.jpg" alt="box"><!--</a>--></div>
-            <div class="img-box11"><!--<a href="galleryModele2/11.jp">--><img src="galleryModele2/11.jpg" alt="box"><!--</a>--></div>
-            <div class="img-box12"><!--<a href="galleryModele2/12.jp">--><img src="galleryModele2/12.jpg" alt="box"><!--</a>--></div>
-        </div>
+        <label class="search-box">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <span class="visually-hidden">Rechercher une photographie</span>
+          <input id="gallery-search" type="search" placeholder="Rechercher une image…" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+      </div>
+
+      <div class="results-line">
+        <p id="results-count" aria-live="polite">12 photographies</p>
+        <p>CLIQUEZ SUR UNE IMAGE POUR L’AGRANDIR</p>
+      </div>
+
+      <div class="photo-grid" id="photo-grid">
+        <button class="photo-card card-wide" type="button" data-index="0" data-full="galleryModele2/1.jpg" data-category="architecture" data-search="pont éclairage nuit architecture ville">
+          <img src="assets/images/optimized/1.webp" alt="Pont suspendu illuminé au-dessus de l'eau pendant la nuit" width="1000" height="618" fetchpriority="high">
+          <span class="photo-caption"><span><strong>La ville après la nuit</strong><small>Architecture · 01</small></span><span class="open-icon" aria-hidden="true">↗</span></span>
+        </button>
+        <button class="photo-card" type="button" data-index="1" data-full="galleryModele2/2.jpg" data-category="architecture" data-search="ville skyline gratte-ciel port coucher soleil">
+          <img src="assets/images/optimized/2.webp" alt="Silhouette de gratte-ciel et port au crépuscule" width="1000" height="618" loading="lazy" decoding="async">
+          <span class="photo-caption"><span><strong>Dernière lumière</strong><small>Architecture · 02</small></span><span class="open-icon" aria-hidden="true">↗</span></span>
+        </button>
+        <button class="photo-card card-tall" type="button" data-index="2" data-full="galleryModele2/3.jpg" data-category="landscape" data-search="mer océan coucher soleil nuages orange">
+          <img src="assets/images/optimized/3.webp" alt="Coucher de soleil aux nuages orangés au-dessus de l'océan" width="1000" height="1236" loading="lazy" decoding="async">
+          <span class="photo-caption"><span><strong>À l'horizon</strong><small>Paysages · 03</small></span><span class="open-icon" aria-hidden="true">↗</span></span>
+        </button>
+        <button class="photo-card" type="button" data-index="3" data-full="galleryModele2/4.jpg" data-category="travel" data-search="avion aile nuages voyage ciel coucher soleil">
+          <img src="assets/images/optimized/4.webp" alt="Aile d'un avion au-dessus d'une mer de nuages au coucher du soleil" width="1000" height="618" loading="lazy" decoding="async">
+          <span class="photo-caption"><span><strong>Entre ciel et terre</strong><small>Voyages · 04</small></span><span class="open-icon" aria-hidden="true">↗</span></span>
+        </button>
+        <button class="photo-card card-tall" type="button" data-index="4" data-full="galleryModele2/5.jpg" data-category="architecture" data-search="clôture palissade ombres lumière architecture">
+          <img src="assets/images/optimized/5.webp" alt="Clôture en bois projetant de longues ombres sur le sol" width="1000" height="1236" loading="lazy" decoding="async">
+          <span class="photo-caption"><span><strong>Jeu d'ombres</strong><small>Architecture · 05</small></span><span class="open-icon" aria-hidden="true">↗</span></span>
+        </button>
+        <button class="photo-card" type="button" data-index="5" data-full="galleryModele2/6.jpg" data-category="landscape" data-search="pont eau baie paysage brume lever soleil">
+          <img src="assets/images/optimized/6.webp" alt="Pont traversant une baie entourée de collines à l'aube" width="1000" height="618" loading="lazy" decoding="async">
+          <span class="photo-caption"><span><strong>Le calme du matin</strong><small>Paysages · 06</small></span><span class="open-icon" aria-hidden="true">↗</span></span>
+        </button>
+        <button class="photo-card card-tall" type="button" data-index="6" data-full="galleryModele2/7.jpg" data-category="architecture" data-search="vue aérienne ville gratte-ciel immeubles">
+          <img src="assets/images/optimized/7.webp" alt="Vue plongeante sur des gratte-ciel et les rues d'une grande ville" width="1000" height="1236" loading="lazy" decoding="async">
+          <span class="photo-caption"><span><strong>Verticalité</strong><small>Architecture · 07</small></span><span class="open-icon" aria-hidden="true">↗</span></span>
+        </button>
+        <button class="photo-card" type="button" data-index="7" data-full="galleryModele2/8.jpg" data-category="landscape" data-search="plage mer rocher coucher soleil ciel rose">
+          <img src="assets/images/optimized/8.webp" alt="Plage et rocher sombre sous un ciel rose au coucher du soleil" width="1000" height="618" loading="lazy" decoding="async">
+          <span class="photo-caption"><span><strong>Dernier rivage</strong><small>Paysages · 08</small></span><span class="open-icon" aria-hidden="true">↗</span></span>
+        </button>
+        <button class="photo-card" type="button" data-index="8" data-full="galleryModele2/9.jpg" data-category="landscape" data-search="ciel orange nuages soleil couchant">
+          <img src="assets/images/optimized/9.webp" alt="Ciel dégradé orange et rose au-dessus de nuages sombres" width="1000" height="618" loading="lazy" decoding="async">
+          <span class="photo-caption"><span><strong>Nuances du soir</strong><small>Paysages · 09</small></span><span class="open-icon" aria-hidden="true">↗</span></span>
+        </button>
+        <button class="photo-card" type="button" data-index="9" data-full="galleryModele2/10.jpg" data-category="architecture" data-search="pont suspendu eau lumières nuit ville">
+          <img src="assets/images/optimized/10.webp" alt="Pont suspendu éclairé se reflétant dans l'eau à la tombée du jour" width="1000" height="618" loading="lazy" decoding="async">
+          <span class="photo-caption"><span><strong>Reflets urbains</strong><small>Architecture · 10</small></span><span class="open-icon" aria-hidden="true">↗</span></span>
+        </button>
+        <button class="photo-card" type="button" data-index="10" data-full="galleryModele2/11.jpg" data-category="landscape" data-search="mer plage rochers falaises brume coucher soleil">
+          <img src="assets/images/optimized/11.webp" alt="Aiguilles rocheuses sur une plage brumeuse au soleil couchant" width="1000" height="618" loading="lazy" decoding="async">
+          <span class="photo-caption"><span><strong>Silence minéral</strong><small>Paysages · 11</small></span><span class="open-icon" aria-hidden="true">↗</span></span>
+        </button>
+        <button class="photo-card card-tall" type="button" data-index="11" data-full="galleryModele2/12.jpg" data-category="travel" data-search="pont oiseaux ciel bleu mer voyage">
+          <img src="assets/images/optimized/12.webp" alt="Oiseaux en vol au-dessus d'un pont près de la côte" width="1000" height="1236" loading="lazy" decoding="async">
+          <span class="photo-caption"><span><strong>Prendre le large</strong><small>Voyages · 12</small></span><span class="open-icon" aria-hidden="true">↗</span></span>
+        </button>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>Aucune photographie ne correspond à votre recherche.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="./"><span class="brand-mark" aria-hidden="true">G.</span><span>GALLERY<span class="brand-period">.</span></span></a>
+    <p>Une collection de moments et de lieux.</p>
+    <span>© <span id="current-year">2026</span> — COLLECTION PHOTOGRAPHIQUE</span>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Visionneuse photographique">
+    <div class="lightbox-topbar">
+      <p id="lightbox-counter">01 / 12</p>
+      <button class="icon-button close-button" type="button" aria-label="Fermer la visionneuse"><span aria-hidden="true">×</span></button>
     </div>
+    <button class="icon-button lightbox-arrow previous-button" type="button" aria-label="Photographie précédente"><span aria-hidden="true">←</span></button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-image" src="galleryModele2/1.jpg" alt="">
+      <figcaption><strong id="lightbox-title"></strong><span id="lightbox-category"></span></figcaption>
+    </figure>
+    <button class="icon-button lightbox-arrow next-button" type="button" aria-label="Photographie suivante"><span aria-hidden="true">→</span></button>
+    <p class="lightbox-hint">Utilisez les flèches du clavier pour naviguer · Échap pour fermer</p>
+  </dialog>
 </body>
-
 </html>
